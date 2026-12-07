@@ -1,0 +1,15 @@
+title: AI 学习笔记
+description: 从基础概念到机器学习、大语言模型、RAG、Agent、评估与 AI 安全的中文知识库。
+lang: zh-CN
+theme: minima
+markdown: kramdown
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+header_pages:
+  - index.md
+  - notes/07-学习路线与项目.md
+  - GLOSSARY.md
+show_excerpts: false
+minima:
+  hide_site_feed_link: false
