@@ -1,5 +1,9 @@
 # AI 学习笔记
 
+[![Deploy AI Notes to GitHub Pages](https://github.com/GPT-design-123/ai-notes/actions/workflows/pages.yml/badge.svg)](https://github.com/GPT-design-123/ai-notes/actions/workflows/pages.yml)
+
+**在线阅读：<https://gpt-design-123.github.io/ai-notes/>**
+
 一套面向初学者、学生和工程实践者的中文人工智能学习笔记。内容从基础概念延伸到机器学习、深度学习、大语言模型、RAG、Agent、评估与 AI 安全。
 
 这套笔记强调三件事：
@@ -39,6 +43,16 @@
 ## 参与贡献
 
 欢迎修正错误、补充例子或增加可靠资料。提交前请阅读 [贡献指南](CONTRIBUTING.md)。
+
+## 自动同步
+
+如果在本机启用了定时同步任务，`scripts/sync.ps1` 会每 30 分钟检查一次内容变化。只有存在修改时才提交并推送到 `main`；推送成功后，GitHub Actions 会自动重新构建公开网站。
+
+也可以手动同步：
+
+```powershell
+powershell -ExecutionPolicy Bypass -File .\scripts\sync.ps1
+```
 
 ## 许可证
 
